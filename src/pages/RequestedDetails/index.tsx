@@ -18,8 +18,6 @@ import { useAuth } from "../../store/AuthContext";
 import { usePedidos } from "../../store/PedidosContext";
 import { useCart } from "../../store/CartContext";
 
-import type { Pedido } from "../../types";
-
 function formato(n: number) {
   return `$${n.toLocaleString("es-CL")}`;
 }
