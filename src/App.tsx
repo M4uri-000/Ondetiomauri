@@ -12,7 +12,7 @@ import Payment from "./pages/Payment";
 import DetallePedido from "./pages/RequestedDetails";
 
 import Header from "./components/Header";
-import fondo from "./assets/images/fondo.png";
+import fondo from "./assets/images/Fondo.png";
 
 import RutaProtegida from "./components/RutaProtegida";
 import Admin from "./pages/Admin";
